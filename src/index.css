@@ -1,0 +1,13 @@
+body {
+  font-family: 'Century Gothic', sans-serif;
+  margin: 0;
+  background-color: #f0f0f0;
+
+/* Center the content vertically + horizontally */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 10px;
+  box-sizing: border-box;
+}
